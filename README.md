@@ -1,7 +1,7 @@
 <h1 align="center">👋 Welcome to my GitHub ! ✨👩‍💻</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&duration=3000&pause=1000&color=4F9D9D&center=true&vCenter=true&width=850&lines=💡+Digital+Health+Engineering+Student;🤖+Building+the+Future+of+AI+in+Healthcare;🧠+Deep+Learning+%7C+Medical+Imaging+%7C+Data+Science;🌍+Turning+Data+into+Care+and+Innovation;🚀+Let's+Revolutionize+Healthcare+Together!">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&duration=3000&pause=1000&color=4F9D9D&center=true&vCenter=true&width=850&lines=💡+AI+%26+Software+Engineering;🤖+Exploring+the+Future+of+Artificial+Intelligence;🧠+Machine+Learning+%7C+Deep+Learning+%7C+Data+Science;⚡+Building+Intelligent+Solutions+Through+Code;🚀+Turning+Ideas+and+Data+into+Innovation!">
 </p>
 
 <div align="center">
